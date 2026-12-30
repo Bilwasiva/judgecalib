@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use JudgeCalib in research or production evaluation pipelines, please cite it as below."
+type: software
+title: "JudgeCalib: Statistical Calibration, Bias Diagnostics & Drift Gates for LLM-as-a-Judge"
+authors:
+  - family-names: "Basu Mallick"
+    given-names: "Bilwasiva"
+    affiliation: "The Ohio State University"
+    email: "basumallick.2@osu.edu"
+version: "1.0.0"
+date-released: "2026-12-30"
+license: MIT
+repository-code: "https://github.com/Bilwasiva/judgecalib"
+url: "https://bilwasiva.github.io/"

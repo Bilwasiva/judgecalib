@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "judgecalib"
+version = "1.0.0"
+description = "Statistical calibration, bias diagnostics (position/verbosity/self-preference), Bradley-Terry de-biasing, and drift CI gates for LLM-as-a-Judge pipelines."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Bilwasiva Basu Mallick", email = "basumallick.2@osu.edu"}
+]
+keywords = ["llm-as-a-judge", "calibration", "evaluation", "bradley-terry", "conformal-prediction", "drift-detection", "ai-evals"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://bilwasiva.github.io/"
+Repository = "https://github.com/Bilwasiva/judgecalib"
+Issues = "https://github.com/Bilwasiva/judgecalib/issues"
+
+[project.scripts]
+judgecalib = "judgecalib.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
